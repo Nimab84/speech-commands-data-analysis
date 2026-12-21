@@ -1,0 +1,6 @@
+true_label,predicted_label,failures_in_pair,illustrative_path,low_energy_flag
+go,no,15,go/0c40e715_nohash_1.wav,False
+down,no,10,down/563aa4e6_nohash_2.wav,False
+right,left,9,right/2d82a556_nohash_1.wav,False
+yes,left,8,yes/1cb788bc_nohash_0.wav,False
+down,go,7,down/4a0e2c16_nohash_0.wav,False

@@ -1,0 +1,9 @@
+model,group,clips,speakers,correct,accuracy
+majority,low_energy,43,11,2,0.046511627906976744
+majority,other,800,170,104,0.13
+mfcc_logistic,low_energy,43,11,19,0.4418604651162791
+mfcc_logistic,other,800,170,519,0.64875
+mfcc_rbf_svm,low_energy,43,11,18,0.4186046511627907
+mfcc_rbf_svm,other,800,170,524,0.655
+logmel_cnn,low_energy,43,11,25,0.5813953488372093
+logmel_cnn,other,800,170,721,0.90125

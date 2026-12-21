@@ -1,0 +1,25 @@
+{
+  "labels": ["down", "go", "left", "no", "right", "stop", "up", "yes"],
+  "expected_clips": {"train": 6266, "validation": 864, "test": 843},
+  "expected_speakers": {"train": 1399, "validation": 177, "test": 174},
+  "selected_metric": "macro_f1",
+  "seed": 42,
+  "bootstrap_repeats": 1000,
+  "mfcc": {"coefficients": 13, "statistics": ["mean", "std", "delta_mean", "delta_std"]},
+  "logistic_regression": {"c_values": [0.01, 0.1, 1.0, 10.0], "max_iter": 1500},
+  "rbf_svm": {"c_values": [1.0, 10.0, 30.0], "gamma_values": ["scale", 0.05]},
+  "cnn": {
+    "channels": [16, 32, 48],
+    "pooled_shape": [4, 2],
+    "hidden_units": 64,
+    "dropout": 0.2,
+    "learning_rates": [0.001, 0.003],
+    "weight_decay": 0.0001,
+    "batch_size": 96,
+    "max_epochs": 32,
+    "patience": 6,
+    "seed": 42,
+    "cpu_threads": 4
+  },
+  "evaluation_gain_db": [0, -6, -12]
+}

@@ -1,0 +1,73 @@
+{
+  "selection_metric": "macro_f1",
+  "selection_split": "validation",
+  "fit_split": "train",
+  "validation": {
+    "majority": {
+      "model": "majority",
+      "parameters": {
+        "strategy": "most_frequent"
+      },
+      "macro_f1": 0.025,
+      "macro_precision": 0.013888888888888888,
+      "macro_recall": 0.125,
+      "accuracy": 0.1111111111111111
+    },
+    "mfcc_logistic": {
+      "model": "mfcc_logistic",
+      "parameters": {
+        "C": 1.0,
+        "max_iter": 1500,
+        "solver": "lbfgs"
+      },
+      "macro_f1": 0.6730416053236832,
+      "macro_precision": 0.6723872990526794,
+      "macro_recall": 0.6754964243533675,
+      "accuracy": 0.6747685185185185
+    },
+    "mfcc_rbf_svm": {
+      "model": "mfcc_rbf_svm",
+      "parameters": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "macro_f1": 0.6830802085786944,
+      "macro_precision": 0.6860783263904019,
+      "macro_recall": 0.6839489674125688,
+      "accuracy": 0.6840277777777778
+    },
+    "logmel_cnn": {
+      "model": "logmel_cnn",
+      "parameters": {
+        "learning_rate": 0.003,
+        "epoch": 8
+      },
+      "macro_f1": 0.9096257540506824,
+      "trainable_parameters": 44184
+    }
+  },
+  "eligible_models": [
+    "majority",
+    "mfcc_logistic",
+    "mfcc_rbf_svm",
+    "logmel_cnn"
+  ],
+  "selected_model": "logmel_cnn",
+  "sha256": {
+    "configs/audio.json": "36469880ca2906a381ea0138aca2e06d9a1c3ca96e4aa0990894fccfd2f920bc",
+    "configs/phase3.json": "8eb5ba4425477476f0cd8c309ca30e05cba9c00c4c28cc1381579781afbde82c",
+    "data/split_manifest.csv": "e12f4541e4adf79540546844bbde59ed6c4eef78cef77cfe827f7056196b2a67",
+    "models/final/majority.joblib": "241faf4e7fc92e112c81dbc8b3288ee586707571784ec893e279a55404276eee",
+    "models/final/mfcc_logistic.joblib": "7bbc470ab4ef680fd4f395afad6830e4eff2978d2bcebda76525d8ca70af3c41",
+    "models/final/mfcc_rbf_svm.joblib": "c9001d1959b1ccd67fcb97b3646a7f918926b0d991dbb9fa6c21055ff638c6e0",
+    "models/final/logmel_cnn.pt": "85d24061758d2ec778cf6b6a2a99a55d599e379b266390f91d07aa6c48482a12"
+  },
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.7.1+cpu",
+    "joblib": "1.6.0"
+  }
+}

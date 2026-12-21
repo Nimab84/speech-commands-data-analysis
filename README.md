@@ -8,6 +8,7 @@ Path D of the Data Analysis project: audio command recognition for unseen speake
 
 - **Phase 1:** [data quality and exploratory analysis](reports/phase1.pdf), with source code and measurements in the root project folders.
 - **Phase 2:** [signal preparation, features, and unsupervised patterns](phase2/reports/phase2.pdf), with all Phase 2 work kept together in [`phase2/`](phase2/README.md).
+- **Phase 3:** [keyword classification benchmark](phase3/reports/phase3.pdf), with training, evaluation, and gain analysis in [the Phase 3 folder](phase3/README.md).
 
 Phase 2 removes 27 exact copies, extracts 142 audio descriptors, and fits training-only PCA and k-means. Its selected two-cluster pattern is stable but has weak command agreement. See the Phase 2 report for the measured results and interpretations.
 

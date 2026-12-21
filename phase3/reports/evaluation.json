@@ -1,0 +1,277 @@
+{
+  "test_clips": 843,
+  "test_speakers": 174,
+  "gains_db": [
+    0,
+    -6,
+    -12
+  ],
+  "selection_record_sha256": "9be0ae08e1dcb9798395e82a2e219df7efdb963dfe5b1481705b4c304e82781e",
+  "selected_model": "logmel_cnn",
+  "bootstrap_repeats": 1000,
+  "baseline_and_model_results": [
+    {
+      "model": "majority",
+      "gain_db": 0,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.02792413066385669,
+      "macro_precision": 0.01571767497034401,
+      "macro_recall": 0.125,
+      "accuracy": 0.1257413997627521,
+      "macro_f1_ci_low": 0.023647467397467398,
+      "macro_f1_ci_high": 0.03213657430635693
+    },
+    {
+      "model": "mfcc_logistic",
+      "gain_db": 0,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6379036231379347,
+      "macro_precision": 0.6438446091351873,
+      "macro_recall": 0.6389797127133807,
+      "accuracy": 0.638196915776987,
+      "macro_f1_ci_low": 0.5916940869185978,
+      "macro_f1_ci_high": 0.6839160006337673
+    },
+    {
+      "model": "mfcc_rbf_svm",
+      "gain_db": 0,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6455904367498556,
+      "macro_precision": 0.657963747607486,
+      "macro_recall": 0.6458576082151924,
+      "accuracy": 0.6429418742586003,
+      "macro_f1_ci_low": 0.5986343003884004,
+      "macro_f1_ci_high": 0.6926741489334427
+    },
+    {
+      "model": "logmel_cnn",
+      "gain_db": 0,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.8854440401324732,
+      "macro_precision": 0.8935094522697264,
+      "macro_recall": 0.8839103584851262,
+      "accuracy": 0.8849347568208779,
+      "macro_f1_ci_low": 0.8425326879899521,
+      "macro_f1_ci_high": 0.920409398419086
+    },
+    {
+      "model": "majority",
+      "gain_db": -6,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.02792413066385669,
+      "macro_precision": 0.01571767497034401,
+      "macro_recall": 0.125,
+      "accuracy": 0.1257413997627521,
+      "macro_f1_ci_low": 0.023647467397467398,
+      "macro_f1_ci_high": 0.03213657430635693
+    },
+    {
+      "model": "mfcc_logistic",
+      "gain_db": -6,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6402107094281193,
+      "macro_precision": 0.6510934192914456,
+      "macro_recall": 0.6409719682447048,
+      "accuracy": 0.6405693950177936,
+      "macro_f1_ci_low": 0.5911641560799842,
+      "macro_f1_ci_high": 0.690840948730898
+    },
+    {
+      "model": "mfcc_rbf_svm",
+      "gain_db": -6,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6579091586018284,
+      "macro_precision": 0.6724333716305506,
+      "macro_recall": 0.6580171235671222,
+      "accuracy": 0.6559905100830368,
+      "macro_f1_ci_low": 0.6089003004977835,
+      "macro_f1_ci_high": 0.7044862940526302
+    },
+    {
+      "model": "logmel_cnn",
+      "gain_db": -6,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.8846531980287424,
+      "macro_precision": 0.8960072935587751,
+      "macro_recall": 0.882755981544525,
+      "accuracy": 0.8837485172004745,
+      "macro_f1_ci_low": 0.8458206232442924,
+      "macro_f1_ci_high": 0.9203504519481012
+    },
+    {
+      "model": "majority",
+      "gain_db": -12,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.02792413066385669,
+      "macro_precision": 0.01571767497034401,
+      "macro_recall": 0.125,
+      "accuracy": 0.1257413997627521,
+      "macro_f1_ci_low": 0.023647467397467398,
+      "macro_f1_ci_high": 0.03213657430635693
+    },
+    {
+      "model": "mfcc_logistic",
+      "gain_db": -12,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6539555322324618,
+      "macro_precision": 0.6675905569147493,
+      "macro_recall": 0.6553212024690871,
+      "accuracy": 0.6548042704626335,
+      "macro_f1_ci_low": 0.605610478723699,
+      "macro_f1_ci_high": 0.7011362473174078
+    },
+    {
+      "model": "mfcc_rbf_svm",
+      "gain_db": -12,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.6501679538243657,
+      "macro_precision": 0.67191203885381,
+      "macro_recall": 0.650736799449822,
+      "accuracy": 0.6488730723606169,
+      "macro_f1_ci_low": 0.6015487805026499,
+      "macro_f1_ci_high": 0.6975331663713825
+    },
+    {
+      "model": "logmel_cnn",
+      "gain_db": -12,
+      "clips": 843,
+      "speakers": 174,
+      "macro_f1": 0.8822446307948661,
+      "macro_precision": 0.8956373248440125,
+      "macro_recall": 0.8808361707802557,
+      "accuracy": 0.8813760379596679,
+      "macro_f1_ci_low": 0.8443717803249092,
+      "macro_f1_ci_high": 0.9169418111481884
+    }
+  ],
+  "paired_differences": [
+    {
+      "kind": "gain_minus_original",
+      "model": "majority",
+      "reference_model": "majority",
+      "gain_db": -6,
+      "macro_f1_delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "majority",
+      "reference_model": "majority",
+      "gain_db": -12,
+      "macro_f1_delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "mfcc_logistic",
+      "reference_model": "mfcc_logistic",
+      "gain_db": -6,
+      "macro_f1_delta": 0.0023070862901846123,
+      "ci_low": -0.012427151239641995,
+      "ci_high": 0.017516301215234256
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "mfcc_logistic",
+      "reference_model": "mfcc_logistic",
+      "gain_db": -12,
+      "macro_f1_delta": 0.01605190909452714,
+      "ci_low": -0.007077378934456788,
+      "ci_high": 0.03752503030037531
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "mfcc_rbf_svm",
+      "reference_model": "mfcc_rbf_svm",
+      "gain_db": -6,
+      "macro_f1_delta": 0.012318721851972803,
+      "ci_low": -0.00013816655115344022,
+      "ci_high": 0.025759677966830947
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "mfcc_rbf_svm",
+      "reference_model": "mfcc_rbf_svm",
+      "gain_db": -12,
+      "macro_f1_delta": 0.00457751707451004,
+      "ci_low": -0.01859697787002436,
+      "ci_high": 0.026214073798846684
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "logmel_cnn",
+      "reference_model": "logmel_cnn",
+      "gain_db": -6,
+      "macro_f1_delta": -0.0007908421037308155,
+      "ci_low": -0.012818544587751435,
+      "ci_high": 0.01232582840250421
+    },
+    {
+      "kind": "gain_minus_original",
+      "model": "logmel_cnn",
+      "reference_model": "logmel_cnn",
+      "gain_db": -12,
+      "macro_f1_delta": -0.0031994093376070953,
+      "ci_low": -0.020054262043290402,
+      "ci_high": 0.01607236556347262
+    },
+    {
+      "kind": "model_minus_reference",
+      "model": "mfcc_logistic",
+      "reference_model": "majority",
+      "gain_db": 0,
+      "macro_f1_delta": 0.609979492474078,
+      "ci_low": 0.5645144043803614,
+      "ci_high": 0.6556895168412927
+    },
+    {
+      "kind": "model_minus_reference",
+      "model": "mfcc_rbf_svm",
+      "reference_model": "mfcc_logistic",
+      "gain_db": 0,
+      "macro_f1_delta": 0.007686813611920917,
+      "ci_low": -0.0178732854150923,
+      "ci_high": 0.032471692171937766
+    },
+    {
+      "kind": "model_minus_reference",
+      "model": "logmel_cnn",
+      "reference_model": "mfcc_logistic",
+      "gain_db": 0,
+      "macro_f1_delta": 0.24754041699453855,
+      "ci_low": 0.20958031034883057,
+      "ci_high": 0.28596429821655595
+    },
+    {
+      "kind": "model_minus_reference",
+      "model": "logmel_cnn",
+      "reference_model": "mfcc_rbf_svm",
+      "gain_db": 0,
+      "macro_f1_delta": 0.23985360338261763,
+      "ci_low": 0.20718573059556789,
+      "ci_high": 0.2742708584434462
+    }
+  ],
+  "output_sha256": {
+    "test_benchmark.csv": "8d605e6ca19c2d1a743bbe7238066a9ac535d7d950fc77656c3f8a85d5ec69fa",
+    "test_per_class.csv": "a3ef57edec59737ad8e56a611b79c2708dd0cd82238e35f5378c5e7d5eae091e",
+    "test_confusion.csv": "67d9cdfee3ce4d12b7c8cc4d15fe4de53dbe78088c1fbc8afdd830c8b89e600d",
+    "test_predictions.csv": "7b49cff88b5adde5c82a4e0eb8f6d5cd91543f23900f03d62528dc4f61a139c0",
+    "test_subgroups.csv": "054f9a8ac7bf22a6b32a84b894bf64f2cfe42882ae148a6e5b524d92f350ff3f",
+    "test_paired_differences.csv": "4137022eb44eb42ceaf7e3da2a633e741a12fc457b351dd5dc9a39dad409c420",
+    "test_cnn_error_examples.csv": "752a3efe09e7458a9e5848371f01366ad87d09247f315ff71d75a23c52657259"
+  }
+}

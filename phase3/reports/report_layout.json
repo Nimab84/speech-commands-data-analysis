@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "Recognizing Commands from New Speakers",
+    "Task, Data, and Speaker Split",
+    "Representations and Model Families",
+    "Validation and Model Freeze",
+    "Frozen Test Benchmark",
+    "Confusion Patterns",
+    "Per-Command Recall and Error Examples",
+    "Controlled Gain Sensitivity",
+    "Error Analysis and Limits",
+    "Reproduction and References"
+  ],
+  "figures": 5,
+  "minimum_content_y": 151.51
+}

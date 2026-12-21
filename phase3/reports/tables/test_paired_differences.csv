@@ -1,0 +1,13 @@
+kind,model,reference_model,gain_db,macro_f1_delta,ci_low,ci_high
+gain_minus_original,majority,majority,-6,0.0,0.0,0.0
+gain_minus_original,majority,majority,-12,0.0,0.0,0.0
+gain_minus_original,mfcc_logistic,mfcc_logistic,-6,0.0023070862901846123,-0.012427151239641995,0.017516301215234256
+gain_minus_original,mfcc_logistic,mfcc_logistic,-12,0.01605190909452714,-0.007077378934456788,0.03752503030037531
+gain_minus_original,mfcc_rbf_svm,mfcc_rbf_svm,-6,0.012318721851972803,-0.00013816655115344022,0.025759677966830947
+gain_minus_original,mfcc_rbf_svm,mfcc_rbf_svm,-12,0.00457751707451004,-0.01859697787002436,0.026214073798846684
+gain_minus_original,logmel_cnn,logmel_cnn,-6,-0.0007908421037308155,-0.012818544587751435,0.01232582840250421
+gain_minus_original,logmel_cnn,logmel_cnn,-12,-0.0031994093376070953,-0.020054262043290402,0.01607236556347262
+model_minus_reference,mfcc_logistic,majority,0,0.609979492474078,0.5645144043803614,0.6556895168412927
+model_minus_reference,mfcc_rbf_svm,mfcc_logistic,0,0.007686813611920917,-0.0178732854150923,0.032471692171937766
+model_minus_reference,logmel_cnn,mfcc_logistic,0,0.24754041699453855,0.20958031034883057,0.28596429821655595
+model_minus_reference,logmel_cnn,mfcc_rbf_svm,0,0.23985360338261763,0.20718573059556789,0.2742708584434462

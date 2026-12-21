@@ -67,3 +67,7 @@ Use speaker IDs only for grouping and aggregate analysis. Attribute Speech Comma
 - [Official mini tutorial](https://www.tensorflow.org/tutorials/audio/simple_audio)
 - [Speech Commands paper](https://arxiv.org/abs/1804.03209)
 - [TensorFlow split rule](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/examples/speech_commands/input_data.py)
+
+## Phase 3 predictive benchmark
+
+The completed [Phase 3 benchmark](phase3/reports/phase3.pdf) compares the constant rule, MFCC logistic regression, MFCC RBF SVM, and a log-mel CNN. Validation selects the log-mel CNN, which obtains test Macro-F1 0.885. The protocol uses 843 retained test clips from 174 held-out speaker IDs, per-class analysis, speaker resampling, and matched attenuation at -6 and -12 dB.

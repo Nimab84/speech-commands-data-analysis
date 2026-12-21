@@ -1,0 +1,5 @@
+model,parameters,macro_f1
+majority,"{""strategy"": ""most_frequent""}",0.025
+mfcc_logistic,"{""C"": 1.0, ""max_iter"": 1500, ""solver"": ""lbfgs""}",0.6730416053236832
+mfcc_rbf_svm,"{""C"": 1.0, ""gamma"": ""scale""}",0.6830802085786944
+logmel_cnn,"{""learning_rate"": 0.003, ""epoch"": 8}",0.9096257540506824

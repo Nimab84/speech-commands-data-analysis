@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "report_sha256": "bd89abb13c5396e9dc92c0ee735db7a5265045cde7bc8a77c80f3054da18aa8c",
+  "evaluation_sha256": "caabcb73fc0471b98d034f2248ddf8b9fd93c8fe79d7a6a613e52dac12fae163",
+  "checks": [
+    "registered split counts, no speaker or PCM overlap",
+    "frozen input and checkpoint fingerprints",
+    "test tables and resampling interval bounds",
+    "independent metric and confusion matrix recomputation",
+    "192 clip-model predictions replayed from verified WAVs",
+    "classical scaling fitted on 6266 training clips",
+    "ten English pages and five readable figures"
+  ]
+}
